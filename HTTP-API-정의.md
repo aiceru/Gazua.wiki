@@ -1,6 +1,6 @@
 # HTTP API list
 ## Stocks
-- `GET` `/v1/stocks/search/q={query}` 종목 코드 검색
+- `GET` `/v1/stocks/search?q={query}` 종목 코드 검색
 ## User
 - `POST` `/v1/users` User join
 - `POST` `/v1/users/auth` User login
